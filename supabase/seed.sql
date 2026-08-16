@@ -1,0 +1,6 @@
+-- seed.sql
+--
+-- Placeholder only. No seed data yet — this file will hold demo data
+-- (sample profiles/issues/etc.) once Developer 1 has run the initial
+-- migrations and Developer 5 has prepared demo content per
+-- docs/DEMO.md. Do not add real data or secrets here.
